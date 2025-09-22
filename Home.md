@@ -4,7 +4,7 @@ Welcome to the LMU Example Capstone Project wiki!
 
 Course: **Graduate Capstone Project Course (CMSI-694-01) Fall 2025 **
 
-Instructor: [Francis Nickels](https://www.linkedin.com/in/francisnickels/)   -  `(use **\<Ctrl\>-\<Click\>** to open in new tab)`
+Instructor: [Francis Nickels](https://www.linkedin.com/in/francisnickels/)   -  `(use <Ctrl>-<Click> to open in new tab)`
 
 ## Initial Project Plan
 
