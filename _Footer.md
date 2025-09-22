@@ -1,3 +1,5 @@
-LMU CMSI-694 Fall 2025 - Example Site
 
-Instructor: Francis Nickels
+***
+
+Loyola Marymount University - Fall 2025
+_Computer Science Graduate Capstone Project Course_
