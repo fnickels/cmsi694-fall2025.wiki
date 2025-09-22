@@ -1,4 +1,3 @@
-
 # JIRA
 
 ## JIRA Backlog
@@ -24,5 +23,7 @@ Sprint 2 - https://lmu-cmsi-694-f2025.atlassian.net/jira/software/projects/MP/bo
 # Zoom 
 
 ## Class Link
+
+[Class Meetings (Tuesdays @ 6 PM)](https://lmula.zoom.us/j/89213185988)
 
 * _Use **\<Ctrl\>-\<Left Mouse Click\>** to open in a new browser tab_
