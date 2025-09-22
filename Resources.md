@@ -13,6 +13,8 @@
 
 [Project JIRA Burndown](https://lmu-cmsi-694-f2025.atlassian.net/jira/software/projects/MP/boards/67/reports/burndown?source=overview)
 
+https://lmu-cmsi-694-f2025.atlassian.net/jira/software/projects/MP/boards/67/reports/burndown?source=overview&atlOrigin=eyJpIjoiMDc1NDUzZmQ2YzRlNGRhYjhjNDljY2JkNWZlOGU3MjEiLCJwIjoiaiJ9
+
 # Brightspace
 
 # Zoom 
