@@ -1,3 +1,5 @@
+_Use **\<Ctrl\>-\<Left Mouse Click\>** to open any of the links below in a new browser tab_
+
 # JIRA
 
 ## JIRA Backlog
@@ -26,4 +28,3 @@ Sprint 2 - https://lmu-cmsi-694-f2025.atlassian.net/jira/software/projects/MP/bo
 
 [Class Meetings (Tuesdays @ 6 PM)](https://lmula.zoom.us/j/89213185988)
 
-* _Use **\<Ctrl\>-\<Left Mouse Click\>** to open in a new browser tab_
