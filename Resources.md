@@ -19,6 +19,8 @@ Sprint 2 - https://lmu-cmsi-694-f2025.atlassian.net/jira/software/projects/MP/bo
 
 # Brightspace
 
+[Fall 2025 Graduate Capstone Project (CMSI-694-01)](https://brightspace.lmu.edu/d2l/home/283621)
+
 # Zoom 
 
 ## Class Link
