@@ -1,8 +1,8 @@
-# LMU CMSI-694 - Fall 2025 - Example Project
+# LMU Example Project
 
-Welcome to the Fall 2025 Example Project wiki!
+Welcome to the Example Project wiki!
 
-Course: **Capstone Project Course**
+Course: **Graduate Capstone Project Course (CMSI-694-01) Fall 2025 **
 
 Instructor: [Francis Nickels](https://www.linkedin.com/in/francisnickels/)
 
