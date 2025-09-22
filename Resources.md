@@ -1,3 +1,5 @@
+# How to use
+
 _Use **\<Ctrl\>-\<Left Mouse Click\>** to open any of the links below in a new browser tab_
 
 # JIRA
