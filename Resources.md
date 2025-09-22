@@ -1,6 +1,8 @@
-# How to use
+### How to use the links below
 
-> _Use **\<Ctrl\>-\<Left Mouse Click\>** to open any of the links below in a new browser tab_
+> `Use <Ctrl>-<Left Mouse Click> to open any of the links below in a new browser tab`
+
+
 
 # JIRA
 
