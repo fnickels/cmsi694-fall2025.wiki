@@ -16,10 +16,15 @@ The example project is designed to help students observe one approach for managi
 
 * Have clearly visible examples
 
+### Value to be created:
+
 ## Sprint 1
 ### Plan
+
 ### Review
+
 ### Retro
+
 ## Sprint 2
 ## Sprint 3
 ## Sprint 4
